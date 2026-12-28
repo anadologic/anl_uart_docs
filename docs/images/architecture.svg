@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="388" viewBox="0 0 515 194" role="img"><title>AXI4-Lite registers feed a TX FIFO and transmitter. RX passes through a synchronizer and receiver to the RX FIFO. Interrupts combine status and events.</title>
+<rect x="0" y="0" width="515" height="194" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<rect x="75" y="13" width="373" height="167" rx="5" fill="#FFFFFF" stroke="#CDDDE0" stroke-width=".65"/>
+<text x="87" y="30" font-size="9.5" fill="#076E73" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AXI4-Lite wrapper</text>
+<text x="434" y="30" font-size="8.2" fill="#455C69" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-weight="400">One clock domain</text>
+<rect x="89" y="44" width="92" height="83" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="135" y="78" font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Registers</text>
+<text x="135" y="94" font-size="9" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">and control</text>
+<rect x="206" y="44" width="82" height="33" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="247" y="58" font-size="9.5" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TX FIFO</text>
+<text x="247" y="69" font-size="7.8" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">16 bytes</text>
+<rect x="316" y="44" width="116" height="33" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="374" y="64" font-size="10" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">TX engine</text>
+<rect x="206" y="94" width="82" height="33" rx="3" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="247" y="108" font-size="9.5" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">RX FIFO</text>
+<text x="247" y="119" font-size="7.8" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">16 bytes</text>
+<rect x="316" y="94" width="116" height="33" rx="3" fill="#123641" stroke="none" stroke-width=".65"/>
+<text x="374" y="114" font-size="10" fill="#FFFFFF" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">RX + sync</text>
+<text x="33" y="75" font-size="9" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">AXI4-Lite</text>
+<text x="33" y="104" font-size="8.5" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="400">32 bits</text>
+<path d="M15,86 L88,86" stroke="#076E73" stroke-width="1.25"/>
+<path d="M15,86 L19.0,83.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M15,86 L19.0,88.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M88,86 L84.0,88.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M88,86 L84.0,83.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M181,60 L205,60" stroke="#076E73" stroke-width="1.25"/>
+<path d="M205,60 L201.0,62.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M205,60 L201.0,57.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M288,60 L315,60" stroke="#076E73" stroke-width="1.25"/>
+<path d="M315,60 L311.0,62.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M315,60 L311.0,57.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M432,60 L496,60" stroke="#076E73" stroke-width="1.25"/>
+<path d="M496,60 L492.0,62.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M496,60 L492.0,57.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="478" y="52" font-size="10" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">tx_o</text>
+<path d="M496,110 L433,110" stroke="#076E73" stroke-width="1.25"/>
+<path d="M433,110 L437.0,107.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M433,110 L437.0,112.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M316,110 L289,110" stroke="#076E73" stroke-width="1.25"/>
+<path d="M289,110 L293.0,107.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M289,110 L293.0,112.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M206,110 L182,110" stroke="#076E73" stroke-width="1.25"/>
+<path d="M182,110 L186.0,107.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M182,110 L186.0,112.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="478" y="102" font-size="10" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">rx_i</text>
+<rect x="89" y="145" width="343" height="24" rx="2" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<text x="260" y="160" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Interrupt status, masks and RX timeout</text>
+<path d="M135,127 L135,144" stroke="#076E73" stroke-width="1.25"/>
+<path d="M135,144 L132.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M135,144 L137.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M247,127 L247,144" stroke="#076E73" stroke-width="1.25"/>
+<path d="M247,144 L244.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M247,144 L249.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M374,127 L374,144" stroke="#076E73" stroke-width="1.25"/>
+<path d="M374,144 L371.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M374,144 L376.5,140.0" stroke="#076E73" stroke-width="1.35"/>
+<path d="M89,157 L15,157" stroke="#076E73" stroke-width="1.25"/>
+<path d="M15,157 L19.0,154.5" stroke="#076E73" stroke-width="1.35"/>
+<path d="M15,157 L19.0,159.5" stroke="#076E73" stroke-width="1.35"/>
+<text x="38" y="149" font-size="10" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">irq_o</text>
+</svg>

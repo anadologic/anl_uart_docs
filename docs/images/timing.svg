@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="312" viewBox="0 0 515 156" role="img"><title>8N1 transmit timing for 0xA5, least significant bit first. The ten symbols occupy ten bit periods. Busy stays high through the stop bit.</title>
+<rect x="0" y="0" width="515" height="156" rx="0" fill="#F1F6F7" stroke="none" stroke-width=".65"/>
+<rect x="75" y="15" width="39" height="95" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<rect x="426" y="15" width="39" height="95" rx="0" fill="#DDF4F2" stroke="none" stroke-width=".65"/>
+<path d="M75,15 L75,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="94.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Start</text>
+<text x="94.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0</text>
+<path d="M114,15 L114,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="133.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D0</text>
+<text x="133.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<path d="M153,15 L153,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="172.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D1</text>
+<text x="172.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0</text>
+<path d="M192,15 L192,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="211.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D2</text>
+<text x="211.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<path d="M231,15 L231,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="250.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D3</text>
+<text x="250.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0</text>
+<path d="M270,15 L270,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="289.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D4</text>
+<text x="289.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0</text>
+<path d="M309,15 L309,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="328.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D5</text>
+<text x="328.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<path d="M348,15 L348,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="367.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D6</text>
+<text x="367.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">0</text>
+<path d="M387,15 L387,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="406.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">D7</text>
+<text x="406.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<path d="M426,15 L426,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="445.5" y="28" font-size="8.5" fill="#162E3B" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Stop</text>
+<text x="445.5" y="82" font-size="9" fill="#076E73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700">1</text>
+<path d="M465,15 L465,120" stroke="#CDDDE0" stroke-width="0.7"/>
+<text x="10" y="53" font-size="9" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">tx_o</text>
+<text x="10" y="106" font-size="9" fill="#162E3B" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="700">busy</text>
+<text x="10" y="139" font-size="8.5" fill="#455C69" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-weight="600">Edge</text>
+<path d="M60,39 L75,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M75,39 L75,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M75,64 L114,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M114,64 L114,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M114,39 L153,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M153,39 L153,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M153,64 L192,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M192,64 L192,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M192,39 L231,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M231,39 L231,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M231,64 L270,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M270,64 L270,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M270,64 L309,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M309,64 L309,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M309,39 L348,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M348,39 L348,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M348,64 L387,64" stroke="#076E73" stroke-width="1.7"/>
+<path d="M387,64 L387,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M387,39 L426,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M426,39 L426,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M426,39 L465,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M465,39 L501,39" stroke="#076E73" stroke-width="1.7"/>
+<path d="M60,113 L75,113" stroke="#123641" stroke-width="1.55"/>
+<path d="M75,113 L75,92" stroke="#123641" stroke-width="1.55"/>
+<path d="M75,92 L465,92" stroke="#123641" stroke-width="1.55"/>
+<path d="M465,92 L465,113" stroke="#123641" stroke-width="1.55"/>
+<path d="M465,113 L501,113" stroke="#123641" stroke-width="1.55"/>
+<text x="75" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">0</text>
+<text x="114" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">N</text>
+<text x="153" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">2N</text>
+<text x="387" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">8N</text>
+<text x="426" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">9N</text>
+<text x="465" y="139" font-size="8.7" fill="#455C69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600">10N</text>
+</svg>
