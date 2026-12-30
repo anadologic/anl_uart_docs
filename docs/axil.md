@@ -15,6 +15,10 @@ The [native interfaces](native.md) remain available separately. The AXI wrapper 
 
 ![AXI4-Lite wrapper with independent TX and RX data paths and a level interrupt](images/architecture.svg)
 
+## Vivado IP Catalog
+
+The customer package includes this peripheral in its `ip/` folder as `anadologic.com:ip:anl_uart_axil:1.0`. Add that folder as an IP repository in Vivado. The configuration dialog sets `C_CLK_FREQ`, `C_SYNC_STAGES` and both FIFO depths. `C_CLK_FREQ` does not follow the connected clock, so enter the actual `s_axi_aclk` rate. The packaged IP fixes the address width at 12 bits and the data width at 32 bits. Accesses in the 4 KiB page beyond the register map return `SLVERR`.
+
 ## Register map
 
 Use word-aligned byte offsets from the peripheral base. Reset values below assume the default generics and an idle line. Reserved read bits return zero. Reserved write bits are ignored. RW means read/write, RO means read-only and WO means write-only.

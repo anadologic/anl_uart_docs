@@ -1,8 +1,16 @@
 # UART verification
 
-**PASS · 28 December 2026 · QuestaSim 10.7c, 64-bit Windows**
+**PASS · 30 December 2026 · QuestaSim 10.7c and Vivado XSim 2023.2, 64-bit Windows**
 
-The combined run passed **3,790 AXI4-Lite transactions**, **1,104 frames in the AXI loopback sweeps**, **12,288 standalone FIFO cycles**, and the existing **9,343 valid native frames**. Both quick and full runs compiled and simulated with zero errors and zero warnings. See [routed timing and CDC](timing.md) and [board validation status](validation.md) for the native example.
+The v1.0.1 benches ran against the unchanged v1.0.0 RTL. In each simulator the combined run passed **3,790 AXI4-Lite transactions**, **1,104 frames in the AXI loopback sweeps**, **12,288 standalone FIFO cycles**, and the existing **9,343 valid native frames**. The quick and full Questa runs compiled and simulated with zero errors and zero warnings. See [routed timing and CDC](timing.md) and [board validation status](validation.md) for the native example.
+
+## Vivado XSim regression
+
+**Passed on 30 December 2026 in Vivado XSim 2023.2.** The XSim script runs the same benches as Questa, followed by the board fixture bench. Every count in this report for the native, FIFO and AXI4-Lite tests was identical in both simulators. XSim supplies no coverage figure here.
+
+The v1.0.0 benches failed in XSim with messages such as `TX line/busy/done at tick 1`. The TX pin, busy and done values were correct at the reported time. The expected frame, held in a procedure constant across a `wait`, had changed value inside the simulator. An independent monitor written without such constants checked 768 TX frames in XSim with zero errors. From v1.0.1 the wire model returns one symbol per call, and the benches store no frame across a `wait`. The Questa results did not change.
+
+Run `vivado -mode batch -source sim/xsim.tcl` from the customer package root, or add `-tclargs quick` for a short run. Look for `UART XSIM PASS`. XSim itself can exit with code 0 after a failed assertion, so the script checks the transcript and sets the exit code.
 
 ## MicroBlaze system simulation
 
@@ -23,7 +31,7 @@ Run `python build/axil.py --simulate` from the customer package root or add `--f
 
 ## Native board fixture
 
-On 28 December 2026 the separate board testbench passed in QuestaSim 10.7c with zero errors and zero warnings. Run `vsim -c -do "do sim/nexys_a7.do"` from the customer package root. The transcript in `out/sim/nexys_a7/questa.log` reports `NEXYS UART PASS` at 26.706836555 ms. The full combined regression above also passed again.
+On 30 December 2026 the separate board testbench passed in QuestaSim 10.7c with zero errors and zero warnings, and in Vivado XSim 2023.2. Run `vsim -c -do "do sim/nexys_a7.do"` from the customer package root. The transcript in `out/sim/nexys_a7/questa.log` reports `NEXYS UART PASS` at 26.706836555 ms. The full combined regression above also passed again.
 
 The bench drives uart_test at the synchronous control boundary in place of the Vivado VIO. It checks simultaneous transfers of 260 bytes per direction at each of 115,200 and 921,600 baud in 8N1, including the transition between 256-byte blocks. Short tests cover odd parity, even parity and the second no-parity encoding. It checks TX data and completion, counter reset and LED status, injects a wrong byte and an extra byte, and verifies that TX finishes even with RX silent. These counts are separate from the combined regression. The USB bridge and JTAG transport require the board.
 
@@ -97,6 +105,7 @@ The 94 missing wrapper toggle bins are the high bits of FIFO levels and threshol
 
 - For this wrapper revision, forcing the RX timeout source low in a separate simulation caused the default AXI bench to fail its four-character check at 27,426 ns. Questa returned exit code 1.
 - In the earlier native-only run, inverting the TX parity bit in an isolated copy caused the quick run to fail at tick 153 for byte `0x00`, mode `10`, divisor 17. The invalid generics `C_CLK_FREQ = 114999` and `C_SYNC_STAGES = 0` each triggered the intended diagnostic.
+- For v1.0.1, eight isolated copies of the RTL each received one fault: inverted TX parity, a missing TX stop bit, a stuck TX data bit, ignored RX parity, ignored RX stop level, a late RX sample point, a disabled RX timeout and a disabled overrun event. The quick Questa run rejected all eight with exit code 1. The XSim script was tried on the inverted parity and disabled timeout copies and rejected both with exit code 1.
 
 ## Tested source snapshot
 
@@ -109,10 +118,12 @@ SHA-256 prefixes identify the source bytes used for this run. The customer archi
 | `rtl/anl_uart_rx.vhd` | `D79A5910CB39B439` |
 | `rtl/anl_uart_fifo.vhd` | `B0B4B4A518AE1954` |
 | `rtl/anl_uart_axil.vhd` | `8B2BB8022B481695` |
-| `tb/uart_model_pkg.vhd` | `44EFAF90EC2C6D85` |
-| `tb/tb_uart_link.vhd` | `E066495846BEAB14` |
-| `tb/tb_uart_rx.vhd` | `07D5EE6B34390179` |
-| `tb/tb_uart_axil.vhd` | `3AA4DD8E7A468EE5` |
+| `tb/uart_model_pkg.vhd` | `FD2464DCF8202D77` |
+| `tb/tb_uart_link.vhd` | `C33531CB4F5AF03C` |
+| `tb/tb_uart_rx.vhd` | `BFB5F350C0E10CDF` |
+| `tb/tb_uart_axil.vhd` | `F0E76A4947FD55AD` |
 | `tb/tb_uart_fifo.vhd` | `0F43951915313B55` |
 | `tb/tb_anl_uart.vhd` | `A2D4571C8301A757` |
 | `sim/run.do` | `AEF7E7E5C61683A2` |
+| `sim/xsim.tcl` | `94BEF25C886F1DFE` |
+| `tb/tb_nexys_uart.vhd` | `11CE7593DB5048E2` |

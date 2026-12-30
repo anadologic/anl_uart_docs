@@ -1,5 +1,13 @@
 # AnadoLogic UART release notes
 
+## 1.0.1 · 30 December 2026
+
+The RTL, C driver, board designs and register map are identical to 1.0.0. Existing designs need no change.
+
+- **Simulation in Vivado.** The self-checking benches now also pass in Vivado XSim 2023.2. The 1.0.0 benches reported false TX failures there because XSim corrupted frame data that the benches held across a `wait`. The UART output was correct. A new script runs the quick or full regression in XSim. See the [verification report](reports/verification.md#vivado-xsim-regression).
+- **Vivado IP Catalog.** The AXI4-Lite peripheral is supplied as a packaged IP with a configuration dialog, clock, reset and level-interrupt interfaces. See the [package checks](reports/reproduction.md#ip-catalog-package).
+- **License.** Individuals can now purchase the IP as well as organizations. The text states that projects, products, units, sites and locations are unlimited and that redistribution, resale and sharing are prohibited. It adds a limitation of liability and governing law. The [license](LICENSE) is published with the public documentation so it can be read before purchase.
+
 ## 1.0.0 · 28 December 2026
 
 The first release provides native TX and RX, a 32-bit AXI4-Lite peripheral, two configurable FIFOs, seven interrupt sources and a C driver. The reference designs target the Nexys A7-100T. The [datasheet](docs/anl_uart_datasheet.pdf) covers configuration, timing diagrams and integration.

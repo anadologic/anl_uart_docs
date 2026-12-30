@@ -4,6 +4,8 @@
 
 **64 of 64 cases passed across 11 final hardware runs.** Both designs transferred **1,000,000 bytes in each direction at each of two baud rates** in 8N1. The PC and FPGA reported exact counts and zero mismatches. Both designs recovered from the injected faults and all 20 resets per design. This release makes no independent pin timing or extended endurance claim.
 
+These results were recorded for v1.0.0. Version 1.0.1 changes no RTL, driver, firmware or board design file, so they apply to it as well. The board tests were not repeated for v1.0.1.
+
 ## Hardware and method
 
 - One Digilent Nexys A7-100T with an XC7A100T identified over JTAG. The JTAG cable and FTDI USB-UART interface had matching board identifiers. The PCB revision was unavailable through the connection. Programming used volatile FPGA memory only.
@@ -46,7 +48,7 @@ Each reset interrupted a requested million-byte transmission. On native hardware
 | U05 traffic | Passed on both designs at both rates. All compared payloads and counts matched. |
 | U05 TX pin rate | Unmeasured. The 1% pin-rate criterion requires independent instrumentation on D4. |
 | U06 recovery | Passed for both designs. FIFO overrun and IRQ checks apply to AXI4-Lite. |
-| U07 endurance | Skipped for v1.0.0. No eight-hour endurance result is claimed. |
+| U07 endurance | Skipped for v1.0.0 and v1.0.1. No eight-hour endurance result is claimed. |
 
 The programmed divisors give 115,207.37 baud at 868 clocks per bit (+0.0064%) and 917,431.19 baud at 109 clocks per bit (−0.4523%), assuming exactly 100 MHz. These are calculated values. USB transfer durations cannot establish pin timing.
 

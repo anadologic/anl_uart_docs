@@ -2,11 +2,11 @@
 
 **Full-duplex UART for VHDL designs and AXI4-Lite systems**
 
-`anl_uart` · v1.0.0 · 28 December 2026
+`anl_uart` · v1.0.1 · 30 December 2026
 
-[**Open the datasheet (PDF)**](docs/anl_uart_datasheet.pdf) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [Release notes](CHANGELOG.md)
+[**Open the datasheet (PDF)**](docs/anl_uart_datasheet.pdf) · [Native interface](docs/native.md) · [AXI registers and interrupts](docs/axil.md) · [Board results](reports/validation.md) · [License](LICENSE) · [Release notes](CHANGELOG.md)
 
-Send and receive bytes directly from FPGA logic or use a processor to service independent TX and RX FIFOs. Both interfaces support runtime baud changes and selectable parity. The package includes synthesizable VHDL-93 source, self-checking tests, a C driver and two Nexys A7-100T designs.
+Send and receive bytes directly from FPGA logic or use a processor to service independent TX and RX FIFOs. Both interfaces support runtime baud changes and selectable parity. The package includes synthesizable VHDL-93 source, a Vivado IP Catalog package, self-checking tests for Vivado XSim and QuestaSim, a C driver and two Nexys A7-100T designs.
 
 ![The AXI4-Lite UART has separate transmit and receive paths, configurable FIFOs and one interrupt output.](docs/images/architecture.svg)
 
@@ -42,14 +42,14 @@ The evidence covers USB-UART traffic. It does not establish pin-level baud accur
 | --- | --- |
 | [Utilization](reports/utilization.md) | The board-tested AXI peripheral used 711 LUTs and 438 flip-flops, including both FIFOs. Processor and debug resources are listed separately. |
 | [Post-route timing](reports/timing.md) | Both reference designs met 100 MHz in Vivado 2023.2. Check setup, hold, crossings and reviewed warnings. |
-| [Verification](reports/verification.md) | QuestaSim reported 99.05% RTL code coverage by file. See the test matrix, seed values, negative controls and coverage gaps. |
+| [Verification](reports/verification.md) | The regression passes in QuestaSim and Vivado XSim. QuestaSim reported 99.05% RTL code coverage by file. See the test matrix, seed values, negative controls and coverage gaps. |
 | [Hardware validation](reports/validation.md) | Transfer times, reset procedure, error injection, interrupt masks and [all 64 results in CSV](reports/nexys_a7_20261228.csv). |
-| [Clean rebuild](reports/reproduction.md) | What was rebuilt from the delivered sources and how the second implementation differs from the board-tested one. |
+| [Clean rebuild](reports/reproduction.md) | What was rebuilt from the delivered sources, how the second implementation differs from the board-tested one, and the IP Catalog checks across nine AMD families. |
 
 ## Commercial package
 
-The purchasing company can use and modify the IP worldwide, indefinitely, across unlimited projects. It may sell finished products incorporating the IP. It may not redistribute the original or modified core as reusable IP. The commercial license disclaims warranties to the extent permitted by law.
+Individuals and organizations can purchase the IP. The purchaser may use and modify it indefinitely, with no limit on projects, products, units, sites or locations, and may sell finished products that contain it. The IP itself may not be redistributed, resold or shared with any other party. Read the complete [commercial license](LICENSE) before purchase. It disclaims warranties and limits liability to the extent permitted by law.
 
-This repository contains documentation and test evidence. The customer ZIP contains the implementation, tests, scripts, board examples, C driver and complete license. See the [documentation notice](NOTICE.md).
+This repository contains documentation and test evidence. The customer ZIP contains the implementation, tests, scripts, board examples, C driver and the same license. See the [documentation notice](NOTICE.md).
 
 [AnadoLogic](https://www.anadologic.com/) · [Contact the engineering team](mailto:info@anadologic.com)
